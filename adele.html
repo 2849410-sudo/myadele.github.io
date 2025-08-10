@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML, CSS, and JavaScript Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+   
+    <p class="lw"><b>ADELE</b></p>
+    <p class="pw"><b>SKYFALL</b></p>
+
+
+    <div class="audio-container">
+       
+        <audio id="audioPlayer" src="https://cdn3.mp3gaa.xyz/swahilisongs/wp-content/uploads/2023/06/Adele_Adele_-_Skyfall.mp3" preload="auto">
+            Your browser does not support the audio element.
+        </audio>
+
+        <div class="controls">
+           
+            <button class="control-button prev-button">&#9664;</button> 
+            
+            <button class="play-button" id="playPauseButton">▶</button>
+          
+            <button class="control-button next-button">&#9654;</button> 
+        </div>
+
+      
+        <div id="progressBar">
+            <div id="progressBarFilled"></div>
+        </div>
+
+        
+        <div class="time-display">
+            <span class="time-text" id="currentTime">0:00</span>
+            <span class="time-text" id="durationTime">0:00</span>
+        </div>
+    </div>
+
+    
+    <script src="script.js"></script>
+
+</body>
